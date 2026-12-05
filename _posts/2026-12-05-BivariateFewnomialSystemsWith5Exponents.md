@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "How few positive zeros can a bivariate fewnomial system with five exponents have?"
+title: "Cubo, how few positive zeros can a bivariate fewnomial system with five exponents have?"
 author: "Josué Tonelli-Cueto"
 description: "We provide a bivariate fewnomial system with five exponents that has 8 positive zeros. We also announce (subject to verification of the proof) that this is the maximum number of positive regular zeros such a system can have, while explaining part of the process."
 excerpt: "We provide a bivariate fewnomial system with five exponents that has 8 positive zeros. We also announce (subject to verification of the proof) that this is the maximum number of positive regular zeros such a system can have, while explaining part of the process."
