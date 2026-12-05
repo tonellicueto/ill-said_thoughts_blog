@@ -132,9 +132,11 @@ Z_+(4,2)=3.
 \]
 </div>
 In this way, the next non-trivial case to explicitly determine is the case of five exponents. In this case, the state of the art was
+<div>
 \[
 7\leq Z_+(5,2)\leq 15.
 \]
+</div>
 Bihan and Sottile[^BihanSottileBound] provided the upper bound, as a special case when $t-n-1=2$. El Hilany[^ElHilanyExample] established the lower bound. Using tropical geometry, he showed that, for $\gamma>\alpha>0$ and $t>0$ sufficiently small, the system
 <div>
 \[
@@ -175,9 +177,11 @@ As part of my experimentation with cyborg-mathematics, I just asked Cubo to try 
 which has 8 positive regular zeros[^eightzeros]. It is interesting to observe that all the examples with 8 positive zeros found so far have as Newton polygon a triangle, where the two non-vertex exponents are in the interior (although very near to the edge).
 
 Initially, Cubo claimed an upper bound of 10 using a refinement of Rolle's theorem argument. Of course, at that moment, I got greedy and I just asked Cubo to keep looking either for a fewnomial system with five exponents and more positive zeros or a better upper bound, as we were (if Cubo was right) in a very narrow gap: $8\leq Z_+(5,2)\leq 10$. After continuing to encourage Cubo to keep looking[^promptssearch], Cubo claimed the following (after a total of around 190 minutes of work by the _statistical machine_):
+<div>
 \[
 Z_+(5,2)=8.
 \]
+</div>
 
 However, the original proof by Cubo was very unreadable: it just described the path of discovery. Cubo provided me with a PDF report of 72 pages! Of course, as said before, I asked Cubo to simplify the proof and improve the exposition[^promptsreport] obtaining a 22-page report (after 23 minutes of reworking it). As of today, even though I have a reasonably sized report, the proof seems to be fairly tedious. I hope to verify and simplify this proof, alone or with collaborators, and prepare an arXiv preprint a clear exposition after I (or we) have managed to digest the argument[^report]. I also hope that this digestion will provide new insights in fewnomial theory.
 
