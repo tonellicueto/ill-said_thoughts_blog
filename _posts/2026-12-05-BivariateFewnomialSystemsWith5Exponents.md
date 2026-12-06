@@ -54,7 +54,7 @@ where $f$ runs over fewnomial systems with $t$ exponents in $n$ variables, i.e.,
 f:\left\{
 \begin{aligned}
 c_{1,1}X^{\alpha_1}+\cdots+c_{1,t}X^{\alpha_t}&=0\\
-\vdots\,\,\,\cdots\,\,\,\vdots&\,\,\vdots\\
+\vdots\\
 c_{n,1}X^{\alpha_1}+\cdots+c_{n,t}X^{\alpha_t}&=0\\
 \end{aligned}
 \right.
