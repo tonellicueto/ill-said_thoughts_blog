@@ -63,3 +63,20 @@
   margin-block: 1.5em;
   line-height: 1.6;
 }
+
+/* Justified prose */
+.page-content .post,
+.page-content .post blockquote {
+  text-align: justify;
+}
+
+/* Left-aligned titles */
+.page-content .post-title,
+.page-content .post-content :is(h1, h2, h3, h4, h5, h6) {
+  text-align: start;
+}
+
+/* Centered question blocks */
+.post-content .question {
+  text-align: center;
+}
