@@ -1,2 +1,65 @@
 // Placeholder to allow defining custom styles that override everything else.
 // (Use `_sass/minima/custom-variables.scss` to override variable defaults)
+/* Ancho del contenido y márgenes adaptables */
+.page-content > .wrapper {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 52rem;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 4vw, 2rem);
+}
+
+/* Columna de lectura */
+.page-content .post {
+  min-width: 0;
+  max-width: 72ch;
+  margin-inline: auto;
+  font-size: clamp(1rem, calc(0.95rem + 0.25vw), 1.125rem);
+  line-height: 1.65;
+  text-align: start;
+}
+
+.page-content .post blockquote {
+  text-align: start;
+}
+
+/* Títulos adaptables y sin justificación */
+.page-content .post-title,
+.page-content .post-content h1 {
+  font-size: clamp(1.8rem, calc(1.1rem + 2vw), 2.625rem);
+  line-height: 1.2;
+  text-align: start;
+  text-wrap: balance;
+}
+
+/* Enlaces largos */
+.post-content a {
+  overflow-wrap: anywhere;
+}
+
+/* Sangría de las notas */
+.post-content .footnotes ol {
+  margin-left: 0;
+  padding-left: 1.5rem;
+}
+
+/* Desplazamiento horizontal dentro de las fórmulas */
+.post-content .MJXc-display {
+  display: flex;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-block: 0.4em;
+}
+
+.post-content .MJXc-display > .MathJax_CHTML {
+  flex: 0 0 auto;
+  width: max-content;
+  margin-inline: auto;
+}
+
+.post-content .question {
+  text-align: center;
+  margin-block: 1.5em;
+  line-height: 1.6;
+}

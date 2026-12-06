@@ -65,10 +65,8 @@ where the $c_{i,j}\in \mathbb{R}$ are the coefficients and the $\alpha_1,\ldots,
 [^realexponent]:  We can allow real exponents with no issue. On the one hand, $x^\alpha$ makes sense for a positive $x$ even with real $\alpha$. On the other hand, allowing real exponents does not change the value of $Z_+(t,n)$ because a sufficiently small perturbation of the exponents turns real exponents into rational ones (without changing the number of positive regular zeros by the implicit function theorem). These rational exponents can then be turned into integer exponents by a change of variables and then into non-negative integer exponents by multiplying the equations by appropriate monomials.
 
 In this way, Kushnirenko's conjecture formally asks the following:
-<div>
-\[
-\text{Are there universal }C>0\text{ and }k>0\text{ such that }Z_+(t,n)\leq (Ct)^{kn}\text{?}
-\]
+<div class="question">
+  Are there universal $C>0$ and $k>0$ such that $Z_+(t,n)\leq (Ct)^{kn}$?
 </div>
 According to Kushnirenko's conjecture, the number of positive regular zeros cannot be very large for a fewnomial system. Further, this is a phenomenon usually observed in polynomial systems coming from applications (such as chemical reaction networks). These systems are naturally fewnomial (or, as it is more commonly said, sparse) and one observes that typically the number of positive/real zeros tends to be a lot smaller than the number of complex zeros. This fact motivates Kushnirenko's conjecture from the applied side.
 
@@ -93,10 +91,8 @@ Z_+(t,n)\leq \frac{\mathrm{e}^2+3}{4}2^{\binom{t-n-1}{2}}n^{t-n-1}.
 Their bound has the advantage that for $t=n+k$, with $k$ fixed, this bound is polynomial in $n$, which provides a good bound for fewnomial systems with just a few more terms than the number of variables. The latter is important for some applications.
 
 Despite the above progress[^history], the bivariate case remains open[^prob]. As of today, the following question (a very restricted version of Kushnirenko's conjecture) remains unanswered:
-<div>
-\[
-\text{Are there }A>0\text{ and }\alpha>0\text{ such that }Z_+(t,2)\leq At^{\alpha}\text{?}
-\]
+<div class="question">
+  Are there universal $A>0$ and $\alpha>0$ such that $Z_+(t,2)\leq At^{\alpha}$?
 </div>
 
 [^LetterToSottile]: Kushnirenko, A. (2008, February 26). [Letter to Frank Sottile](https://franksottile.github.io/research/pdf/Kushnirenko.pdf).
