@@ -21,7 +21,7 @@ pasa su tiempo
 ese mate de calabaza  
 
 aún sin color,  
-con cada sol   
+con cada sol,   
 se desllena  
 y rellena  
 de yerba vieja  
