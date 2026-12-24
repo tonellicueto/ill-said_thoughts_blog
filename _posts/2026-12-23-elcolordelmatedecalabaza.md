@@ -57,9 +57,7 @@ en ese mate de calabaza
 <br/>
 <br/>
 <div class="jumbotron abstract" style="font-style: italic;">
-El presente poema está inspirado por el proceso de curación del mate de calabaza. Cuando se cura un mate de calabaza, el color no surge hasta que el mate se pone a secar tras varias rondas de llenarlo con yerba (usada o no, pero usualmente usada) y agua tibia. En si mismo, el hecho de que el color se manifieste solo pasado el proceso de curación, como un color que se extiende por la paredes de la calabaza, es una metáfora en si.
-<br/>
-La presente versión es un refinamiento de <span onclick="AlternativeDisplay()">la versión postal mandada desde Montevideo, Uruguay, el 19 de diciembre del 2026</span> en 6 series (I, II, III, IV, V y VI) más tres fragmentos en 24 postales (una serie de siete, cuatro de tres, una de dos y tres sueltas).
+El presente poema está inspirado por el proceso de curación del mate de calabaza. Cuando se cura un mate de calabaza, el color no surge hasta que el mate se pone a secar tras varias rondas de llenarlo con yerba (usada o no, pero usualmente usada) y agua tibia. En si mismo, el hecho de que el color se manifieste solo pasado el proceso de curación, como un color que se extiende por la paredes de la calabaza, es una metáfora en si.<br/><br/>La presente versión es un refinamiento de <span onclick="AlternativeDisplay()">la versión postal mandada desde Montevideo, Uruguay, el 19 de diciembre del 2026</span> en 6 series (I, II, III, IV, V y VI) más tres fragmentos en 24 postales (una serie de siete, cuatro de tres, una de dos y tres sueltas).
 </div>
 
 
